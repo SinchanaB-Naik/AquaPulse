@@ -1,0 +1,6 @@
+{
+  "name": "AquaPulse — Smart Water Tank Monitoring",
+  "description": "Smart water tank monitoring dashboard with AI usage prediction, leakage detection, automatic overflow prevention, smart motor automation, analytics, rainwater harvesting calculator, and AI water-saving advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
